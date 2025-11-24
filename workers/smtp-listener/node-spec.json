@@ -1,0 +1,16 @@
+{
+	"type": "smtp-listener",
+	"name": "SMTP Server",
+	"docker_image": "worker-smtp",
+	"inputs": [],
+	"outputs": ["default"],
+	"deployment": {
+		"ports": {
+			"8025/tcp": [{ "HostPort": "2525" }]
+		},
+		"env": {
+			"PYTHONUNBUFFERED": "1",
+			"LOG_LEVEL": "DEBUG"
+		}
+	}
+}

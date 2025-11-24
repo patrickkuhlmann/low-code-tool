@@ -1,0 +1,14 @@
+{
+	"type": "mime-parser",
+	"name": "Email Parser",
+	"docker_image": "worker-parser",
+	"inputs": ["default"],
+	"outputs": ["default"],
+	"deployment": {
+		"ports": {},
+		"env": {
+			"PYTHONUNBUFFERED": "1",
+			"LOG_LEVEL": "DEBUG"
+		}
+	}
+}

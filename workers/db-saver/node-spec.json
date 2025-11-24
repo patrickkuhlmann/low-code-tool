@@ -1,0 +1,27 @@
+{
+	"type": "db-saver",
+	"name": "MongoDB Saver",
+	"docker_image": "worker-db",
+	"inputs": ["default"],
+	"outputs": [],
+	"deployment": {
+		"ports": {},
+		"env": {
+			"PYTHONUNBUFFERED": "1",
+			"LOG_LEVEL": "DEBUG"
+		}
+	},
+	"auxiliary_containers": [
+		{
+			"name": "mongodb",
+			"image": "mongo:6.0",
+			"volumes": [
+				{
+					"type": "volume",
+					"name": "db_data",
+					"mount": "/data/db"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,6 @@
+node_modules
+.git
+nats_data
+mongo_data
+*.log
+docker-compose.yml

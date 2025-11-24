@@ -1,0 +1,34 @@
+networks:
+    flowrunner_net:
+        name: flowrunner_net
+        driver: bridge
+
+services:
+    nats:
+        image: nats:2.9-alpine
+        container_name: nats_server
+        # Enable JetStream (-js) and Dashboard (-m)
+        command: '-js -m 8222'
+        networks:
+            - flowrunner_net
+        ports:
+            - '4222:4222'
+            - '8222:8222'
+        volumes:
+            - nats_data:/data
+        restart: always
+
+    orchestrator:
+        build: .
+        container_name: orchestrator_core
+        restart: always
+        networks:
+            - flowrunner_net
+        volumes:
+            - /var/run/docker.sock:/var/run/docker.sock
+            - ./flow.json:/app/flow.json
+            - ./workers:/app/workers
+            - ./sdks:/app/sdks
+
+volumes:
+    nats_data:

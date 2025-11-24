@@ -1,0 +1,16 @@
+{
+  "name": "low-code-tool",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dockerode": "^4.0.9",
+    "nats": "^2.29.3",
+    "os": "^0.1.2"
+  }
+}

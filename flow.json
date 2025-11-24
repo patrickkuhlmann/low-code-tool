@@ -1,0 +1,32 @@
+{
+	"nodes": [
+		{
+			"id": "891b6687-8b1e-46c4-93d3-547729467757",
+			"type": "smtp-listener"
+		},
+		{
+			"id": "c28d6687-8b1e-46c4-93d3-547729468899",
+			"type": "mime-parser"
+		},
+		{
+			"id": "f44d6687-8b1e-46c4-93d3-547729460011",
+			"type": "db-saver"
+		}
+	],
+	"edges": [
+		{
+			"id": "edge_a1b2c3d4-0000-0000-0000-e5f6g7h8i9j0",
+			"source": "891b6687-8b1e-46c4-93d3-547729467757",
+			"sourceHandle": "default",
+			"target": "c28d6687-8b1e-46c4-93d3-547729468899",
+			"targetHandle": "default"
+		},
+		{
+			"id": "edge_b2c3d4e5-1111-1111-1111-f6g7h8i9j0k1",
+			"source": "c28d6687-8b1e-46c4-93d3-547729468899",
+			"sourceHandle": "default",
+			"target": "f44d6687-8b1e-46c4-93d3-547729460011",
+			"targetHandle": "default"
+		}
+	]
+}

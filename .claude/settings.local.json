@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:natsbyexample.com)",
+      "WebFetch(domain:docs.nats.io)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
